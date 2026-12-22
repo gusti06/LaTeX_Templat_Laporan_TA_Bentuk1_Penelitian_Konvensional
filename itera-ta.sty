@@ -14,6 +14,8 @@
 % ---------- Huruf: Times New Roman ----------
 \RequirePackage[T1]{fontenc}
 \RequirePackage[utf8]{inputenc}
+% Load amssymb before newtxmath; reversing this order redefines \Bbbk.
+\RequirePackage{amsmath,amssymb}
 \IfFileExists{newtxtext.sty}
   {\RequirePackage{newtxtext}\RequirePackage{newtxmath}}
   {\RequirePackage{mathptmx}}
@@ -27,7 +29,6 @@
 \RequirePackage{setspace}
 \RequirePackage{graphicx}
 \RequirePackage[table]{xcolor}
-\RequirePackage{amsmath,amssymb}
 \RequirePackage{array,tabularx,longtable,booktabs,multirow,makecell}
 \RequirePackage{float}
 \RequirePackage{enumitem}
